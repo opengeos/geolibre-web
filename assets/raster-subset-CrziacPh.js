@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/tools-BzKea2yx.js","assets/geolibre_wasm-B5c6KApu.js"])))=>i.map(i=>d[i]);
+import{t as u}from"./preload-helper-DMqgPH9O.js";var a=null;function r(){return a??=u(()=>import("./tools-BzKea2yx.js"),__vite__mapDeps([0,1])).catch(t=>{throw a=null,t}),a}async function s(t,e){return(await r()).extractCogSubset(t,e)}async function n(t,e){return(await r()).extractWmsSubset(t,e)}async function c(t,e){return(await r()).extractXyzTileSubset(t,e)}export{n,c as r,s as t};

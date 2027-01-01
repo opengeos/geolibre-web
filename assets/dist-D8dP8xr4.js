@@ -1,0 +1,1 @@
+import{n as d}from"./preload-helper-DMqgPH9O.js";var e;(function(r){r.load=function(){return d(()=>import("./webdggrid-DXz4-rLn.js").then(o=>()=>o.Webdggrid.load()),[])}})(e||(e={}));export{e as Webdggrid};
